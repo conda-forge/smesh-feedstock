@@ -21,6 +21,6 @@ target_platform:
 tbb_devel:
 - '2023'
 vtk:
-- 9.7.0
+- 9.7.2
 zlib:
 - '1'
